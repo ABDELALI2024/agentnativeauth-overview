@@ -35,4 +35,4 @@ A practical architecture guide for securing autonomous AI agents in production b
 **AgentNativeAuth.com** is available for acquisition by teams building in AI agent identity, security, and authorization infrastructure.  
 - Inquiries: `contact@agentnativeauth.com`
 - Secure transfer via Escrow.com
--
+
